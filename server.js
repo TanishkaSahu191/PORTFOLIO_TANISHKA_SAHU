@@ -392,11 +392,12 @@ function syncPortfolioKnowledge() {
 - Full Name: Tanishka Sahu
 - Age: 19 years old
 - Location: Chandigarh, India
-- Role: Creative 3D Developer & Full-Stack Software Engineer / Computer Science & Engineering Undergraduate
-- College: Vellore Institute of Technology (VIT Bhopal / VIT Vellore)
+- Current Role: MERN Stack Developer at Ricoz Innovation (Joined November 2026 – Present)
+- Summary: MERN Stack Developer & Full-Stack Engineer / Computer Science & Engineering Undergraduate
+- College: Vellore Institute of Technology (VIT Bhopal)
 - Degree: Bachelor of Technology (B.Tech) in Computer Science & Engineering (2025–2029 / Ongoing)
 - Academic Standing: CGPA 9.52
-- Core Philosophy: Highly focused on developing modern full-stack web applications with React.js and the MERN stack, complemented by an active commitment to continuous learning and technical rigor. Deeply passionate about space exploration, scientific inquiry, spatial graphics, WebGL, algorithms, and technological research, striving to apply computational methods to complex real-world challenges.
+- Core Philosophy: Highly focused on engineering scalable full-stack web applications with MongoDB, Express, React.js, and Node.js (MERN), complemented by strong analytical problem solving and continuous learning. Deeply passionate about space exploration, creative 3D web technologies, WebGL, algorithms, and technical rigor.
 
 ## 2. TECHNICAL CAPABILITIES & SKILLS
 - Programming Languages: C++, Python, JavaScript (ES6+), TypeScript, HTML5, CSS3, GLSL Shaders.

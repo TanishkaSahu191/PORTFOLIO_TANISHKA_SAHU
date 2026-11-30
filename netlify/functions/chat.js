@@ -3,13 +3,14 @@ const PORTFOLIO_KNOWLEDGE = `
 
 ## 1. IDENTITY & PROFESSIONAL SUMMARY
 - Full Name: Tanishka Sahu
-- Headline: Second Year Computer Science & Engineering Undergraduate (B.Tech CSE)
+- Current Professional Role: MERN Stack Developer at Ricoz Innovation (Joined November 2026 – Present)
+- Headline: MERN Stack Developer @ Ricoz Innovation | B.Tech CSE (VIT Bhopal)
 - Institution: Vellore Institute of Technology (VIT Bhopal University), India
 - Expected Graduation: 2029 (Batch 2025–2029)
 - Academic Standing: CGPA 9.52 / 10.0
 - Secondary Education: Class 12 (90% - Physics, Chemistry, Math), Class 10 (97% - Top 1%)
 - Location: Chandigarh, India
-- Core Competencies: Spatial Computing, 3D WebGL Engines, Full-Stack Architecture, Algorithms & Data Structures (500+ LeetCode), Cloud/IoT Integrations.
+- Core Competencies: MERN Stack (MongoDB, Express, React, Node.js), Spatial Computing, 3D WebGL Engines, Full-Stack Architecture, Algorithms & Data Structures (500+ LeetCode), Cloud/IoT Integrations.
 
 ## 2. TECHNICAL SKILLS & STACK
 - Languages: C++, Python, TypeScript, JavaScript, SQL, HTML5, CSS3, GLSL.

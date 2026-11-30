@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="certBgSih" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f" />
+      <stop offset="50%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#060e1d" />
+    </linearGradient>
+    <linearGradient id="goldBorderSih" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="25%" stop-color="#0284c7" />
+      <stop offset="50%" stop-color="#bae6fd" />
+      <stop offset="75%" stop-color="#0369a1" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="sealCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="40%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <filter id="cyanGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="560" rx="16" fill="url(#certBgSih)" stroke="#1e3a8a" stroke-width="2" />
+  <rect x="24" y="24" width="752" height="512" rx="12" fill="none" stroke="url(#goldBorderSih)" stroke-width="3" />
+  <rect x="36" y="36" width="728" height="488" rx="8" fill="none" stroke="url(#goldBorderSih)" stroke-width="1" stroke-dasharray="6,4" opacity="0.75" />
+
+  <g fill="none" stroke="url(#goldBorderSih)" stroke-width="2">
+    <path d="M 46 70 L 46 46 L 70 46" />
+    <circle cx="56" cy="56" r="3" fill="#38bdf8" />
+    <path d="M 754 70 L 754 46 L 730 46" />
+    <circle cx="744" cy="56" r="3" fill="#38bdf8" />
+    <path d="M 46 490 L 46 514 L 70 514" />
+    <circle cx="56" cy="504" r="3" fill="#38bdf8" />
+    <path d="M 754 490 L 754 514 L 730 514" />
+    <circle cx="744" cy="504" r="3" fill="#38bdf8" />
+  </g>
+
+  <g transform="translate(400, 100)" text-anchor="middle">
+    <circle cx="0" cy="0" r="28" fill="#0f172a" stroke="url(#goldBorderSih)" stroke-width="2" />
+    <polygon points="0,-16 14,12 -14,12" fill="none" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="0" cy="2" r="4" fill="#38bdf8" />
+  </g>
+
+  <text x="400" y="156" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="13" font-weight="700" fill="#94a3b8" letter-spacing="4">MINISTRY OF EDUCATION &amp; AICTE (GOVT. OF INDIA)</text>
+  <text x="400" y="196" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="28" font-weight="900" fill="url(#goldBorderSih)" letter-spacing="2">SMART INDIA HACKATHON '26</text>
+  <text x="400" y="235" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-style="italic" fill="#cbd5e1">National Innovation Credential Awarded to</text>
+
+  <text x="400" y="285" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="1">TANISHKA SAHU</text>
+  <line x1="220" y1="300" x2="580" y2="300" stroke="url(#goldBorderSih)" stroke-width="1.5" />
+
+  <text x="400" y="335" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="16" fill="#e2e8f0">
+    for exceptional excellence as a <tspan fill="#38bdf8" font-weight="800">NATIONAL FINALIST &amp; TEAM LEAD</tspan>
+  </text>
+  <text x="400" y="362" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="17" font-weight="700" fill="#bae6fd" letter-spacing="0.5">
+    SMART CIVIC INFRASTRUCTURE &amp; DISTRIBUTED AI
+  </text>
+  <text x="400" y="390" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13.5" fill="#94a3b8">
+    Selected across pan-India collegiate evaluations for architectural scalability and engineering depth.
+  </text>
+
+  <g transform="translate(130, 455)">
+    <circle cx="0" cy="0" r="38" fill="url(#sealCyan)" filter="url(#cyanGlow)" />
+    <circle cx="0" cy="0" r="33" fill="#0a192f" stroke="#bae6fd" stroke-width="1.5" stroke-dasharray="4,2" />
+    <text x="0" y="-8" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="8.5" font-weight="800" fill="#38bdf8" letter-spacing="1">AICTE</text>
+    <text x="0" y="8" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="900" fill="#ffffff">★ 2026 ★</text>
+    <text x="0" y="20" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="8" font-weight="700" fill="#38bdf8">FINALIST</text>
+  </g>
+
+  <g transform="translate(620, 455)" text-anchor="middle">
+    <path d="M -90 -12 Q -50 -35 -20 -15 T 40 -20 T 90 -10" fill="none" stroke="#38bdf8" stroke-width="1.8" />
+    <line x1="-100" y1="2" x2="100" y2="2" stroke="#334155" stroke-width="1" />
+    <text x="0" y="18" font-family="-apple-system, sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">National Evaluation Board</text>
+    <text x="0" y="32" font-family="-apple-system, sans-serif" font-size="10" fill="#64748b">Smart India Hackathon • Gov. of India</text>
+  </g>
+
+  <text x="400" y="515" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#64748b" letter-spacing="2">
+    CREDENTIAL ID: SIH-2026-NATL-FIN-TS • VERIFIED HONORS
+  </text>
+</svg>

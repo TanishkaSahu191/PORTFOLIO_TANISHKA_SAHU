@@ -3218,7 +3218,7 @@
           { num: '02', tokens: [{ text: '// Official Profile: Tanishka Sahu (VIT Bhopal University)', col: '#6e7781' }] },
           { num: '03', tokens: [{ text: 'export const ', col: '#cf222e' }, { text: 'TanishkaSahuResume ', col: '#8250df' }, { text: '= {', col: '#24292f' }] },
           { num: '04', tokens: [{ text: '  name: ', col: '#0550ae' }, { text: '"Tanishka Sahu"', col: '#0a3069' }, { text: ',', col: '#24292f' }] },
-          { num: '05', tokens: [{ text: '  headline: ', col: '#0550ae' }, { text: '"Second Year Passionate Learner in Computer Science"', col: '#0a3069' }, { text: ',', col: '#24292f' }] },
+          { num: '05', tokens: [{ text: '  role: ', col: '#0550ae' }, { text: '"MERN Stack Developer @ Ricoz Innovation"', col: '#116329' }, { text: ',', col: '#24292f' }] },
           { num: '06', tokens: [{ text: '  institution: ', col: '#0550ae' }, { text: '"Vellore Institute of Technology, Bhopal"', col: '#0a3069' }, { text: ',', col: '#24292f' }] },
           { num: '07', tokens: [{ text: '  degree: ', col: '#0550ae' }, { text: '"B.Tech Computer Science & Engineering (2025–2029)"', col: '#0a3069' }, { text: ',', col: '#24292f' }] },
           { num: '08', tokens: [{ text: '  cgpa: ', col: '#0550ae' }, { text: '9.52', col: '#116329' }, { text: ', // Academic Standing', col: '#6e7781' }] },
@@ -3416,7 +3416,7 @@
           { num: '02', tokens: [{ text: '// Official Profile: Tanishka Sahu (VIT Bhopal University)', col: '#8b949e' }] },
           { num: '03', tokens: [{ text: 'export const ', col: '#ff7b72' }, { text: 'TanishkaSahuResume ', col: '#d2a8ff' }, { text: '= {', col: '#c9d1d9' }] },
           { num: '04', tokens: [{ text: '  name: ', col: '#79c0ff' }, { text: '"Tanishka Sahu"', col: '#a5d6ff' }, { text: ',', col: '#c9d1d9' }] },
-          { num: '05', tokens: [{ text: '  headline: ', col: '#79c0ff' }, { text: '"Second Year Passionate Learner in Computer Science"', col: '#a5d6ff' }, { text: ',', col: '#c9d1d9' }] },
+          { num: '05', tokens: [{ text: '  role: ', col: '#79c0ff' }, { text: '"MERN Stack Developer @ Ricoz Innovation"', col: '#7ee787' }, { text: ',', col: '#c9d1d9' }] },
           { num: '06', tokens: [{ text: '  institution: ', col: '#79c0ff' }, { text: '"Vellore Institute of Technology, Bhopal"', col: '#a5d6ff' }, { text: ',', col: '#c9d1d9' }] },
           { num: '07', tokens: [{ text: '  degree: ', col: '#79c0ff' }, { text: '"B.Tech Computer Science & Engineering (2025–2029)"', col: '#a5d6ff' }, { text: ',', col: '#c9d1d9' }] },
           { num: '08', tokens: [{ text: '  cgpa: ', col: '#79c0ff' }, { text: '9.52', col: '#7ee787' }, { text: ', // Academic Standing', col: '#8b949e' }] },
@@ -3531,7 +3531,7 @@
 
         ctx.fillStyle = '#0284c7';
         ctx.font = '600 22px "Space Grotesk", sans-serif';
-        ctx.fillText('Second Year Passionate Learner in Computer Science', 200, 155);
+        ctx.fillText('MERN Stack Developer @ Ricoz Innovation', 200, 155);
 
         // Section Dividers & Content
         ctx.fillStyle = '#475569';
@@ -3655,7 +3655,7 @@
 
         ctx.fillStyle = '#8be5e5';
         ctx.font = '600 22px "Space Grotesk", sans-serif';
-        ctx.fillText('Second Year Passate Learner in Computer Science', 200, 155);
+        ctx.fillText('MERN Stack Developer @ Ricoz Innovation', 200, 155);
 
         // Section Dividers & Content
         ctx.fillStyle = '#94a3b8';
@@ -4308,6 +4308,126 @@
             { label: 'Preparation', value: '500+ Problems' },
             { label: 'Format', value: 'High-Stakes Live Contest' }
           ]
+        },
+        {
+          id: 5,
+          cat: 'hackathon',
+          catLabel: 'Ministry of Education',
+          catClass: 'cyan',
+          year: '2026',
+          title: "Smart India Hackathon '26",
+          org: 'Ministry of Education & AICTE (Govt. of India)',
+          seal: 'National Finalist (Team Lead)',
+          sealIcon: '★',
+          summary: 'National finalist recognized for AI-powered public infrastructure automation.',
+          scopeHeading: 'Civic Infrastructure & Technical Scope',
+          scopeDesc: 'Selected as pan-India National Finalist and Team Lead, architecting distributed systems for real-time civic resource tracking, predictive demand scheduling, and cloud data synchronization.',
+          certImg: './cert-sih-finalist.svg',
+          certAlt: 'Smart India Hackathon 2026 Finalist Certificate',
+          skills: ['Distributed Systems', 'Civic AI', 'Cloud Scheduling', 'Team Leadership', 'API Gateways'],
+          credentialId: 'VERIFY: SIH-2026-NATL-FIN-TS',
+          metrics: [
+            { label: 'Level', value: 'National Finalist' },
+            { label: 'Role', value: 'Team Lead' },
+            { label: 'Organizers', value: 'AICTE / MoE' },
+            { label: 'Domain', value: 'Smart Infrastructure' }
+          ]
+        },
+        {
+          id: 6,
+          cat: 'specialization',
+          catLabel: 'Ricoz Innovation',
+          catClass: 'emerald',
+          year: '2026',
+          title: 'MERN Stack Developer Fellowship',
+          org: 'Ricoz Innovation • Engineering Division',
+          seal: 'MERN Developer (Nov 2026 – Present)',
+          sealIcon: '✦',
+          summary: 'Full-stack production development with React, Node.js, Express, and MongoDB.',
+          scopeHeading: 'Full-Stack Architecture & Production Scope',
+          scopeDesc: 'Spearheading production web development at Ricoz Innovation, developing responsive user interfaces, modular REST APIs, secure token auth pipelines, and optimized MongoDB aggregation workflows.',
+          certImg: './cert-ricoz.svg',
+          certAlt: 'Ricoz Innovation MERN Stack Developer Certificate',
+          skills: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'REST APIs', 'Production Scalability'],
+          credentialId: 'VERIFY: RICOZ-DEV-2026-MERN-TS',
+          metrics: [
+            { label: 'Role', value: 'MERN Developer' },
+            { label: 'Tenure', value: 'Nov 2026 – Present' },
+            { label: 'Core Stack', value: 'MERN Architecture' },
+            { label: 'Focus', value: 'Production Systems' }
+          ]
+        },
+        {
+          id: 7,
+          cat: 'competition',
+          catLabel: 'Campus Deployment',
+          catClass: 'purple',
+          year: '2026',
+          title: 'ParkShark — Smart Campus Deployment',
+          org: 'VIT Bhopal Campus Innovation Initiative',
+          seal: 'Active Campus System • Three.js',
+          sealIcon: '✦',
+          summary: 'Deployed 3D Digital Twin & QR-based smart cycle management system across campus.',
+          scopeHeading: 'Spatial Systems & Security Scope',
+          scopeDesc: 'Designed and deployed an interactive 3D digital campus twin with real-time 2D HUD minimap, dynamic QR check-in/out mechanics, and tamper-resistant SHA-256 cryptographic pass verification.',
+          certImg: './cert-parkshark.svg',
+          certAlt: 'ParkShark Production Deployment Credential',
+          skills: ['Three.js 3D', 'WebSockets', 'QR Telemetry', 'SHA-256 Security', 'Campus Twin'],
+          credentialId: 'VERIFY: PARKSHARK-PROD-2026-VITB',
+          metrics: [
+            { label: 'Deployment', value: 'VIT Campus Live' },
+            { label: 'Engine', value: 'Three.js & Canvas' },
+            { label: 'Verification', value: 'SHA-256 Anti-Tamper' },
+            { label: 'Status', value: 'Active Production' }
+          ]
+        },
+        {
+          id: 8,
+          cat: 'specialization',
+          catLabel: 'FinTech Systems',
+          catClass: 'amber',
+          year: '2026',
+          title: 'PiggyPocket — Financial Engine',
+          org: 'FinTech Architecture & Systems Review',
+          seal: 'Deterministic Engine • 59 Tests',
+          sealIcon: '★',
+          summary: 'Automated student allowance & dynamic spending limit engine with 100% test pass rate.',
+          scopeHeading: 'Budget Logic & Test Coverage Scope',
+          scopeDesc: 'Engineered a deterministic financial management platform with zero-debt calculations, adaptive daily spending allowance algorithms, categorized transaction logs, and 59/59 passing unit test suites.',
+          certImg: './cert-piggypocket.svg',
+          certAlt: 'PiggyPocket FinTech Engine Credential',
+          skills: ['Test-Driven Dev', 'Deterministic Math', 'FinTech Logic', 'Unit Testing (59/59)', 'State Machines'],
+          credentialId: 'VERIFY: PIGGY-TEST-59PASS-2026',
+          metrics: [
+            { label: 'Test Suite', value: '59 / 59 Passed (100%)' },
+            { label: 'Architecture', value: 'Deterministic Engine' },
+            { label: 'Algorithm', value: 'Adaptive Allowance' },
+            { label: 'Security', value: 'Zero-Debt Guardrails' }
+          ]
+        },
+        {
+          id: 9,
+          cat: 'hackathon',
+          catLabel: 'Platform Leadership',
+          catClass: 'gold',
+          year: '2026',
+          title: 'HackFest — Platform Lead',
+          org: 'VIT Bhopal Developer Communities',
+          seal: '500+ Participants Scaled',
+          sealIcon: '✦',
+          summary: 'Lead architect for college hackathon portal managing registrations, judging, and live scoring.',
+          scopeHeading: 'Operations Infrastructure & Leadership Scope',
+          scopeDesc: 'Led end-to-end technical infrastructure for collegiate hackathon with 500+ active hackers, orchestrating automated skill-tag matchmaking, live evaluation rubrics, and high-concurrency event telemetry.',
+          certImg: './cert-hackfest.svg',
+          certAlt: 'HackFest Platform Lead Credential',
+          skills: ['Event Operations', 'Team Matchmaking', 'High Concurrency', 'Live Telemetry', 'Full-Stack Lead'],
+          credentialId: 'VERIFY: HACKFEST-LEAD-2026-VITB',
+          metrics: [
+            { label: 'Scale', value: '500+ Hackers' },
+            { label: 'Role', value: 'Lead Architect' },
+            { label: 'Telemetry', value: 'Real-Time Scorer' },
+            { label: 'Division', value: 'Tech Steering Lead' }
+          ]
         }
       ];
 
@@ -4480,6 +4600,13 @@
           this.nextLandscapeCert();
         }
       });
+
+      // Window resize listener to recompute dynamic suspension layout
+      window.addEventListener('resize', () => {
+        if (this.isRunning) {
+          this.cacheLayout();
+        }
+      });
     }
 
     openLandscapePage(idx) {
@@ -4633,6 +4760,8 @@
     cacheLayout() {
       if (!this.modal || !this.svg) return;
       const modalRect = this.modal.getBoundingClientRect();
+      const currentScroll = this.stage ? this.stage.scrollTop : 0;
+
       this.cachedLayout = this.cards.map((card, idx) => {
         const eyeletL = card.querySelector('[data-eyelet="left"]');
         const eyeletR = card.querySelector('[data-eyelet="right"]');
@@ -4656,24 +4785,27 @@
         let anchorX1 = (cardCenterX + eyeletLX) - modalRect.left;
         let anchorX2 = (cardCenterX + eyeletRX) - modalRect.left;
         let anchorY = 70;
+        let isAnchorInStage = false;
 
         if (bracket) {
           const bRect = bracket.getBoundingClientRect();
           const bCenter = (bRect.left + bRect.width / 2) - modalRect.left;
           anchorX1 = bCenter - 14;
           anchorX2 = bCenter + 14;
-          anchorY = (bRect.top + bRect.height / 2) - modalRect.top;
+          isAnchorInStage = !!bracket.closest('#saturnHangingStage');
+          anchorY = ((bRect.top + bRect.height / 2) - modalRect.top) + (isAnchorInStage ? currentScroll : 0);
         }
 
         return {
           baseCenterX: cardCenterX - modalRect.left,
-          baseTopY: cardTopY - modalRect.top,
+          baseTopY: (cardTopY - modalRect.top) + currentScroll,
           eyeletLX,
           eyeletRX,
           eyeletY,
           anchorX1,
           anchorX2,
-          anchorY
+          anchorY,
+          isAnchorInStage
         };
       });
     }
@@ -4681,6 +4813,7 @@
     start() {
       this.isRunning = true;
       this.startTime = performance.now();
+      if (this.stage) this.stage.scrollTop = 0;
       this.collapseCard(false);
       this.cards.forEach(c => { c.style.transform = 'none'; });
       this.cacheLayout();
@@ -4818,6 +4951,7 @@
 
     updateStringLines() {
       if (!this.cachedLayout || !this.svg) return;
+      const scrollY = this.stage ? this.stage.scrollTop : 0;
 
       this.cardPhysics.forEach((phys, idx) => {
         const lines = this.stringLines[idx];
@@ -4829,8 +4963,14 @@
           lines.right.style.opacity = '0';
           return;
         }
-        lines.left.style.opacity = '1';
-        lines.right.style.opacity = '1';
+
+        if (phys.el.classList.contains('is-filtered-out')) {
+          lines.left.style.opacity = '0.12';
+          lines.right.style.opacity = '0.12';
+        } else {
+          lines.left.style.opacity = '1';
+          lines.right.style.opacity = '1';
+        }
 
         const hoverLift = phys.isHovered ? -10 : 0;
         const currentY = phys.currentY + hoverLift;
@@ -4839,9 +4979,10 @@
         const cos = Math.cos(rad);
         const sin = Math.sin(rad);
 
-        // Hinge center at top of card
+        // Hinge center at top of card, dynamically factoring in scrolling
         const hingeX = layout.baseCenterX + currentX;
-        const hingeY = layout.baseTopY + currentY;
+        const hingeY = (layout.baseTopY - scrollY) + currentY;
+        const currentAnchorY = layout.isAnchorInStage ? (layout.anchorY - scrollY) : layout.anchorY;
 
         // Rotate left and right eyelets around top hinge
         const cardX1 = hingeX + (layout.eyeletLX * cos - layout.eyeletY * sin);
@@ -4852,12 +4993,12 @@
 
         // Set string line coordinates with zero DOM reflows
         lines.left.setAttribute('x1', layout.anchorX1.toFixed(1));
-        lines.left.setAttribute('y1', layout.anchorY.toFixed(1));
+        lines.left.setAttribute('y1', currentAnchorY.toFixed(1));
         lines.left.setAttribute('x2', cardX1.toFixed(1));
         lines.left.setAttribute('y2', cardY1.toFixed(1));
 
         lines.right.setAttribute('x1', layout.anchorX2.toFixed(1));
-        lines.right.setAttribute('y1', layout.anchorY.toFixed(1));
+        lines.right.setAttribute('y1', currentAnchorY.toFixed(1));
         lines.right.setAttribute('x2', cardX2.toFixed(1));
         lines.right.setAttribute('y2', cardY2.toFixed(1));
       });

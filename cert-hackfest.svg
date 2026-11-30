@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <linearGradient id="certBgFest" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140a24" />
+      <stop offset="50%" stop-color="#210f3a" />
+      <stop offset="100%" stop-color="#0b0416" />
+    </linearGradient>
+    <linearGradient id="goldBorderIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="25%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#e0e7ff" />
+      <stop offset="75%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="sealIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff" />
+      <stop offset="40%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#4338ca" />
+    </linearGradient>
+    <filter id="indigoGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="800" height="560" rx="16" fill="url(#certBgFest)" stroke="#3730a3" stroke-width="2" />
+  <rect x="24" y="24" width="752" height="512" rx="12" fill="none" stroke="url(#goldBorderIndigo)" stroke-width="3" />
+  <rect x="36" y="36" width="728" height="488" rx="8" fill="none" stroke="url(#goldBorderIndigo)" stroke-width="1" stroke-dasharray="6,4" opacity="0.75" />
+
+  <g fill="none" stroke="url(#goldBorderIndigo)" stroke-width="2">
+    <path d="M 46 70 L 46 46 L 70 46" />
+    <circle cx="56" cy="56" r="3" fill="#818cf8" />
+    <path d="M 754 70 L 754 46 L 730 46" />
+    <circle cx="744" cy="56" r="3" fill="#818cf8" />
+    <path d="M 46 490 L 46 514 L 70 514" />
+    <circle cx="56" cy="504" r="3" fill="#818cf8" />
+    <path d="M 754 490 L 754 514 L 730 514" />
+    <circle cx="744" cy="504" r="3" fill="#818cf8" />
+  </g>
+
+  <g transform="translate(400, 100)" text-anchor="middle">
+    <circle cx="0" cy="0" r="28" fill="#1e1035" stroke="url(#goldBorderIndigo)" stroke-width="2" />
+    <path d="M -14 6 L -6 -8 L 4 0 L 14 -12" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="14" cy="-12" r="3" fill="#818cf8" />
+  </g>
+
+  <text x="400" y="156" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="13" font-weight="700" fill="#94a3b8" letter-spacing="4">DEVELOPER COMMUNITIES &amp; HACKATHON OPERATIONS</text>
+  <text x="400" y="196" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="28" font-weight="900" fill="url(#goldBorderIndigo)" letter-spacing="2">HACKFEST: PLATFORM LEAD</text>
+  <text x="400" y="235" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-style="italic" fill="#cbd5e1">Systems Architecture &amp; Operations Leadership Awarded to</text>
+
+  <text x="400" y="285" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="34" font-weight="800" fill="#ffffff" letter-spacing="1">TANISHKA SAHU</text>
+  <line x1="220" y1="300" x2="580" y2="300" stroke="url(#goldBorderIndigo)" stroke-width="1.5" />
+
+  <text x="400" y="335" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="16" fill="#e2e8f0">
+    serving as <tspan fill="#818cf8" font-weight="800">LEAD PLATFORM ARCHITECT</tspan> for HackFest Operations
+  </text>
+  <text x="400" y="362" text-anchor="middle" font-family="'Space Grotesk', -apple-system, sans-serif" font-size="17" font-weight="700" fill="#e0e7ff" letter-spacing="0.5">
+    500+ PARTICIPANTS • REAL-TIME LEADERBOARD • LIVE TELEMETRY
+  </text>
+  <text x="400" y="390" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13.5" fill="#94a3b8">
+    Architected team matchmaking workflow, automated rubric scoring, and live event telemetry infrastructure.
+  </text>
+
+  <g transform="translate(130, 455)">
+    <circle cx="0" cy="0" r="38" fill="url(#sealIndigo)" filter="url(#indigoGlow)" />
+    <circle cx="0" cy="0" r="33" fill="#140a24" stroke="#e0e7ff" stroke-width="1.5" stroke-dasharray="4,2" />
+    <text x="0" y="-8" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="8.5" font-weight="800" fill="#818cf8" letter-spacing="1">500+ USERS</text>
+    <text x="0" y="8" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="900" fill="#ffffff">★ LEAD ★</text>
+    <text x="0" y="20" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="8" font-weight="700" fill="#818cf8">ARCHITECT</text>
+  </g>
+
+  <g transform="translate(620, 455)" text-anchor="middle">
+    <path d="M -90 -12 Q -50 -35 -20 -15 T 40 -20 T 90 -10" fill="none" stroke="#818cf8" stroke-width="1.8" />
+    <line x1="-100" y1="2" x2="100" y2="2" stroke="#3730a3" stroke-width="1" />
+    <text x="0" y="18" font-family="-apple-system, sans-serif" font-size="12" font-weight="700" fill="#f1f5f9">HackFest Steering Committee</text>
+    <text x="0" y="32" font-family="-apple-system, sans-serif" font-size="10" fill="#64748b">Technical Operations Directorate</text>
+  </g>
+
+  <text x="400" y="515" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#64748b" letter-spacing="2">
+    CREDENTIAL ID: HACKFEST-LEAD-2026-VITB • VERIFIED ARCHITECT
+  </text>
+</svg>

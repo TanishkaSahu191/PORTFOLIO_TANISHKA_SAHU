@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Cursor Tracking & Rocket Launch Transition</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- ========================================================
+       1. HERO SECTION: CURSOR TRACKING & PUSH BUTTON
+       ======================================================== -->
+  <main class="stage" id="stage" aria-label="Interactive Hero Stage">
+    <div class="frame" id="scene">
+      <!-- Background Plate Layers -->
+      <div class="plate" aria-hidden="true"></div>
+      <div class="plate-shade" aria-hidden="true"></div>
+
+      <!-- Astronaut Video: Tracks Cursor Movement -->
+      <div class="head-clip" aria-hidden="true">
+        <video id="headClip" muted playsinline preload="auto" crossorigin="anonymous"></video>
+      </div>
+
+      <!-- Astronaut Helmet Visor: Closes during launch -->
+      <div class="helmet-shell" id="helmetShell" aria-hidden="true">
+        <img id="helmet" src="./assets/helmet-cutout.png" alt="Astronaut Helmet" />
+      </div>
+
+      <!-- Hero Titles (Customize for your project) -->
+      <section class="copy-block" aria-labelledby="hero-title">
+        <h1 id="hero-title">Welcome to Next Horizon</h1>
+        <p class="subtitle">~ Interactive 3D Experience</p>
+      </section>
+
+      <!-- Tactile 3D "PUSH ME" Button -->
+      <button id="pushButton" class="push-button" type="button" aria-pressed="false"
+        aria-label="Push to launch rocket and proceed to the next page" title="Push to Launch">
+        <span>PUSH</span>
+        <span>ME</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- ========================================================
+       2. ROCKET LAUNCH TRANSITION OVERLAY
+       ======================================================== -->
+  <div id="rocketTransition" class="rocket-transition" aria-hidden="true">
+    <div class="rocket-warp-bg"></div>
+    <div class="warp-speed-lines"></div>
+
+    <!-- Sci-Fi HUD Navigation Display -->
+    <div class="launch-hud">
+      <div class="hud-corner top-left"></div>
+      <div class="hud-corner top-right"></div>
+      <div class="hud-corner bottom-left"></div>
+      <div class="hud-corner bottom-right"></div>
+
+      <div class="hud-status-badge">
+        <span class="hud-pulse-dot"></span>
+        <span>TRAJECTORY LOCKED</span>
+      </div>
+      <!-- Destination Title (Customize for your project) -->
+      <h2 class="hud-destination">DISCOVER THE FUTURE</h2>
+      <div class="hud-countdown" id="launchCountdown">WARP DRIVE: ENGAGED</div>
+    </div>
+
+    <!-- Animated High-Tech Rocket with SVG Plasma Thrusters -->
+    <div class="rocket-craft" id="rocketCraft">
+      <svg class="rocket-svg" viewBox="0 0 160 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="rocketBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="45%" stop-color="#e0e8f5" />
+            <stop offset="100%" stop-color="#8ba3c7" />
+          </linearGradient>
+          <linearGradient id="rocketFinGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ff3b30" />
+            <stop offset="100%" stop-color="#b0160e" />
+          </linearGradient>
+          <linearGradient id="plumeGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="20%" stop-color="#ffe600" />
+            <stop offset="60%" stop-color="#ff4500" />
+            <stop offset="100%" stop-color="rgba(255, 30, 0, 0)" />
+          </linearGradient>
+          <filter id="thrusterGlow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="12" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Dynamic Thruster Flame -->
+        <g class="thruster-fire" filter="url(#thrusterGlow)">
+          <polygon points="62,260 98,260 80,375" fill="url(#plumeGrad)" />
+          <polygon points="68,260 92,260 80,340" fill="#ffffff" opacity="0.9" />
+        </g>
+
+        <!-- Stabilizer Wings -->
+        <path d="M 50 170 L 15 250 L 50 240 Z" fill="url(#rocketFinGrad)" />
+        <path d="M 110 170 L 145 250 L 110 240 Z" fill="url(#rocketFinGrad)" />
+
+        <!-- Fuselage Core -->
+        <path d="M 80 20 Q 52 80 50 245 L 110 245 Q 108 80 80 20 Z" fill="url(#rocketBodyGrad)" stroke="#1a2538"
+          stroke-width="2" />
+
+        <!-- Dorsal Spine -->
+        <polygon points="76,60 84,60 82,240 78,240" fill="#32496d" />
+
+        <!-- Cockpit Window -->
+        <circle cx="80" cy="90" r="14" fill="#0b1b36" stroke="#4da3ff" stroke-width="2.5" />
+        <circle cx="76" cy="86" r="4.5" fill="#ffffff" opacity="0.8" />
+
+        <!-- Cadet Skyranger Stripes -->
+        <rect x="58" y="140" width="44" height="6" fill="#ff3b30" />
+        <rect x="62" y="152" width="36" height="3" fill="#ffcc00" />
+
+        <!-- Engine Nozzle -->
+        <polygon points="60,245 100,245 92,265 68,265" fill="#1b2432" stroke="#485973" stroke-width="2" />
+      </svg>
+
+      <!-- Dynamic Particle Sparks -->
+      <div class="thruster-sparks">
+        <span class="spark s1"></span>
+        <span class="spark s2"></span>
+        <span class="spark s3"></span>
+        <span class="spark s4"></span>
+        <span class="spark s5"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hyperdrive White Flash Overlay -->
+  <div class="hyperdrive-flash" id="hyperdriveFlash"></div>
+
+  <!-- ========================================================
+       3. TARGET DESTINATION PAGE / SECTION
+       (Replace this with your project's main page or configure
+        redirect in script.js)
+       ======================================================== -->
+  <section id="destinationPage" class="destination-page" aria-label="Destination Page">
+    <div class="destination-container">
+      <div class="destination-badge">MISSION ARRIVAL // SUCCESS</div>
+      <h2 class="destination-title">Welcome to the New Page!</h2>
+      <p class="destination-description">
+        You have successfully launched through hyperdrive! This section represents your new page or dashboard.
+        You can replace this section with your own content, or configure <code>script.js</code> to redirect to another URL (e.g. <code>window.location.href = 'home.html'</code>).
+      </p>
+
+      <div class="destination-actions">
+        <!-- Return / Test Again Button -->
+        <button id="btnReturnToLaunch" class="btn-primary" type="button">
+          <span>← Launch Again (Test Hero)</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Component Script -->
+  <script src="./script.js"></script>
+</body>
+</html>
